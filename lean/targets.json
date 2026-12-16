@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-171420-6230-LargestPrimeFactorOfConsecutiveProductAboveLogPowerEventually",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "8288ea9bd1224338011e2324e964bad8303d310ce002feaf782267d0a0271201",
+      "source": {
+        "revision": "0afadacaf2a1ee0f11609d4676b26b1f033fc701",
+        "path": "README.md",
+        "sha256": "a9f8936b6917b04a12e4a2f3eb2beb4499f57d4690287505187532e39e95bd8e",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed p. 27, PDF p. 3, second displayed inequality after equation (4), immediately after the clause introducing the threshold.",
+        "prior_credit": "Paul Erdős proposed the eventual lower bound after discussing the earlier iterated-logarithm estimate in equation four."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every real $\\varepsilon>0$, there is an integer threshold $N\\ge 2$ such that every integer $n>N$ satisfies\n\n$$P(n(n+1))>(\\log n)^{2-\\varepsilon}.$$",
+          "title": "Erdős Problem 368 on an eventual lower bound for the largest prime factor of adjacent products",
+          "value": "A proof would give a strict lower bound for every sufficiently large product of consecutive integers at each logarithmic exponent below two."
+        },
+        "zh": {
+          "statement": "对每个实数 $\\varepsilon>0$，都存在整数阈值 $N\\ge 2$，使得每个整数 $n>N$ 都满足\n\n$$P(n(n+1))>(\\log n)^{2-\\varepsilon}$$。",
+          "title": "埃尔德什问题 368 相邻整数乘积最大素因子的最终下界",
+          "value": "一个证明将说明，对每个小于二的对数幂指数，所有充分大的相邻整数乘积的最大素因子都严格高于相应阈值。"
+        }
+      }
+    }
+  }
 }
