@@ -1,3 +1,21 @@
+# Erdős Problem 368 on an eventual lower bound for the largest prime factor of adjacent products
+
+## Original statement
+
+For every real $\varepsilon>0$, there is an integer threshold $N\ge 2$ such that every integer $n>N$ satisfies
+
+$$P(n(n+1))>(\log n)^{2-\varepsilon}.$$
+
+## Source or original work
+
+Paul Erdős, Problems and results on number theoretic properties of consecutive integers and related questions, Congressus Numerantium XVI, 1976, pp. 25–44. Printed p. 27, PDF p. 3, second displayed inequality after equation (4), immediately after the clause introducing the threshold.
+
+## Definitions and assumptions
+
+For an integer $m\ge 2$, let $P(m)$ be its largest prime factor. Write $\log$ for the natural logarithm.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
